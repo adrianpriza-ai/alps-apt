@@ -141,3 +141,16 @@ Section: utils
 Priority: optional
 Description: Advanced Linux Package System
 
+Package: alps
+Version: 1.2.2
+Architecture: armhf
+Maintainer: adrianpriza-ai
+Filename: pool/main/armhf/alps_1.2.2_armhf.deb
+Size: 2378216
+MD5sum: 1c3ef284b4aedaa8adb999779ba52b5f
+SHA1: 00c144001a4460f02d0bb1ec869e0d6962a30217
+SHA256: 372fcfc71fe5d50269f6e2826483581b8fa21656fd94587c5a6706a555e3b012
+Section: utils
+Priority: optional
+Description: Advanced Linux Package System
+

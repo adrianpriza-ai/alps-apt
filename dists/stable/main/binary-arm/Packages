@@ -11,3 +11,16 @@ SHA256: 6e59e64bfb5ec230d14185d7df029e2b866656ba2dd1f8586875606a38f7efb7
 Homepage: https://github.com/adrianpriza-ai/alps
 Description: Advanced Linux Package System (Termux build)
 
+Package: alps
+Version: 1.2.2
+Architecture: arm
+Maintainer: @adrianpriza-ai
+Installed-Size: 7301
+Filename: pool/main/arm/alps-termux_1.2.2_arm.deb
+Size: 2189560
+MD5sum: 86351e1b952389f32d2e04e3beb46f53
+SHA1: 294b0d61979697c67cf56c1691f31750ffe408fe
+SHA256: d07c3e1b9c72e0881e3888ece413483ad9af8c7f38a58d49a4de268e535dbf39
+Homepage: https://github.com/adrianpriza-ai/alps
+Description: Advanced Linux Package System (Termux build)
+

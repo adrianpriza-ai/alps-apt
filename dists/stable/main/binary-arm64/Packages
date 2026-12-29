@@ -141,3 +141,16 @@ Section: utils
 Priority: optional
 Description: Advanced Linux Package System
 
+Package: alps
+Version: 1.2.2
+Architecture: arm64
+Maintainer: adrianpriza-ai
+Filename: pool/main/arm64/alps_1.2.2_arm64.deb
+Size: 2293380
+MD5sum: f19bad31cb86060344eed922238c659f
+SHA1: 8bbfb63d1b0a7888b1b75d3974bb43b333745f3c
+SHA256: 54dc1cc20fbc382ab24ae845090f576cf5b60b6338e4b0c762df2cbc71967d67
+Section: utils
+Priority: optional
+Description: Advanced Linux Package System
+
